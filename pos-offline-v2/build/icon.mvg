@@ -1,0 +1,9 @@
+push graphic-context
+viewbox 0 0 512 512
+fill '#185adb'
+roundrectangle 0,0 512,512 112,112
+fill '#10bfa2'
+circle 405,107 505,107
+fill '#ffffff'
+path 'M 146,118 L 288,118 C 362,118 410,159 410,226 C 410,298 357,341 276,341 L 227,341 L 227,403 L 146,403 Z M 227,184 L 227,275 L 272,275 C 308,275 329,259 329,229 C 329,199 308,184 272,184 Z'
+pop graphic-context
